@@ -1,6 +1,8 @@
 
 # 👋 Hi, I'm Md Arshalan Ansari
 
+📧 **Email:** mdarshalan1012@gmail.com
+
 ## 🎓 Education
 
 ### 📚 Class X (SSC)
@@ -18,10 +20,8 @@
 ### 🎓 Bachelor of Business Administration (BBA)
 - **College:** Bhawanipur Global Campus
 - **Course:** BBA
-- **Duration:** 2026 - 2030
+- **Duration:** 2026–2030
 - **Status:** Pursuing
-
----
 
 ## 📊 Academic Summary
 
@@ -29,8 +29,11 @@
 |---|---|---|---|
 | Class X | Future Hope School | 65% | 2024 |
 | Class XII | Alok Bharti Model School | 75% | 2026 |
-| BBA | Bhawanipur Global Campus | Pursuing | 2026-2030 |
+| BBA | Bhawanipur Global Campus | Pursuing | 2026–2030 |
 
 ---
+
+## 📬 Contact Me
+- **Email:** [mdarshalan1012@gmail.com](mailto:mdarshalan1012@gmail.com)
 
 ⭐ Thanks for visiting my GitHub profile!
